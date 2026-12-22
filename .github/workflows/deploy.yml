@@ -115,7 +115,7 @@ jobs:
 
       - name: Check Elastic Beanstalk Health status
         run: |
-        aws elasticbeanstalk describe-health \
+          aws elasticbeanstalk describe-health \
           --environment-name ${{ secrets.EB_ENVIRONMENT_NAME }} \
           --attribute HealthStatus --query "HealthStatus" 
         env:
