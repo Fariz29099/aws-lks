@@ -47,7 +47,7 @@ jobs:
 
     - name: Tag Docker image
       run:
-        docker tag testing:${{ github.sha }} ${{ secrets.ECR_REGISTRY }}/testing:${{ github.sha }} \
+        docker tag testing:${{ github.sha }} ${{ secrets.ECR_REGISTRY }}/testing:${{ github.sha }}
 
     - name: Push Docker image to ECR
       run:
